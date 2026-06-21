@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome - GroceryMart</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* 🔥 Banner */
+        .hero {
+            height: 100vh;
+            background: url('assets/images/banner.jpg') no-repeat center center/cover;
+            position: relative;
+        }
+
+        /* 🔝 Top-right buttons */
+        .top-buttons {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+        }
+
+        /* 🔘 Button style */
+        .btn {
+            padding: 10px 18px;
+            margin-left: 10px;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            cursor: pointer;
+            background: #2e7d32;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #1b5e20;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="hero">
+
+    <!-- 🔥 TOP RIGHT BUTTONS -->
+    <div class="top-buttons">
+        <a href="auth">
+            <button class="btn">Login</button>
+        </a>
+
+        <a href="auth#register">
+            <button class="btn">Register</button>
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
